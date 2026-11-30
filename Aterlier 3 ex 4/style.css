@@ -1,0 +1,37 @@
+body {
+    margin: 0px;
+     scroll-behavior: smooth;
+}
+
+header#haut {
+    background-color: #DCEBF5;
+    color: #245B80;
+    height: 80px;
+    padding: 20px;
+}
+
+nav.navigation {
+    background-color: #245B80;
+    color: #fff;
+    padding: 12px;
+    position: sticky;
+    /*sticky*/
+    top: 0px;
+    z-index: 2;
+}
+
+main {
+    min-height: 3200px;
+    padding: 20px;
+    scroll-behavior: smooth;
+}
+
+a.retour {
+    background-color: #245B80;
+    padding: 10px;
+    color: #fff;
+    text-decoration: none;
+    position: fixed;
+    bottom: 15px;
+    right: 15px;
+}
