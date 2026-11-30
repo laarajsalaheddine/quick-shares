@@ -1,0 +1,28 @@
+.ligne span {
+    display: inline-block;
+    background-color: #DCEBF5;
+    width: 50px;
+    height: 40px;
+    text-align: center;
+    line-height: 40px;
+    margin-bottom: 8px;
+}
+
+.ligne .b {
+    display: none;
+}
+
+.ligne .masque {
+    visibility: hidden;
+}
+
+.actualites {
+    width: 300px;
+    height: 100px;
+    padding: 10px;
+    border: 1px solid #245B80;
+    overflow-y: auto;
+}
+.actualites p {
+    margin-bottom: 9px;
+}
