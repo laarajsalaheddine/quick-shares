@@ -1,0 +1,43 @@
+{
+    "products": [
+        {
+            "id": 1,
+            "name": "Ordinateur",
+            "price": 800
+        },
+        {
+            "id": 2,
+            "name": "Téléphone",
+            "price": 500
+        },
+        {
+            "id": 3,
+            "name": "Casque",
+            "price": 75
+        }
+    ],
+    "expense": [
+        {
+            "id": 1,
+            "titre": "Transport",
+            "montant": 50
+        },
+        {
+            "id": 2,
+            "titre": "Nourriture",
+            "montant": 100
+        },
+        {
+            "id": 3,
+            "titre": "Loisirs",
+            "montant": 120
+        }
+    ],
+    "users": [
+        {
+            "id": 1,
+            "name": "John Doe",
+            "email": "jsdoe@example.com"
+        }
+    ]
+}
